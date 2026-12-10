@@ -34,6 +34,8 @@ ________
 ## What each member did:
 Alejandra A.
 - Part 2
+  - Track B: Implement a Paper chosen
+  - Paper chosen: R. A. Fisher (1936), The Use of Multiple Measurements in Taxonomic Problems. 
 
 Helena M.
 - Part 1:
