@@ -1,6 +1,8 @@
 import numpy as np
 from scipy import special
 
+print(np.random.default_rng().integers(0, 2**31))
+
 def log_likelihood_ratio(x, mu0, S0, mu1, S1) -> np.ndarray: # works for S0 != S1
     return 0.5 * (np.linalg.slogdet(S0)[1] - np.linalg.slogdet(S1)[1] +
                   np.sum((x - mu0) * np.linalg.solve(S0, (x - mu0).T).T - (x - mu1) * np.linalg.solve(S1, (x - mu1).T).T, axis = -1))
