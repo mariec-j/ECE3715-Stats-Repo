@@ -6,7 +6,8 @@
 
 ## Total Run Time:
 
-____ seconds # done 2026-12-09
+Part 1: 14.076 seconds # done 2026-12-09
+Part 2: ______ seconds # done 2026-12-09
 
 ## Functions:
 
