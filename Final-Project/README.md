@@ -32,16 +32,19 @@ ________
 
 ## What each member did:
 Alejandra A.
-- 
+- Part 2
 
 Helena M.
-- Step 2
-- Step 3
+- Part 1:
+  - Step 2
+  - Step 3
 
 Marie J.
-- Step 4
+- Part 1:
+  - Step 4
 
 Nathan Z.
 - Functions
-- Step 1
-- Step 5
+- Part 1:
+  - Step 1
+  - Step 5
