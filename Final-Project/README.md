@@ -35,7 +35,8 @@ Alejandra A.
 - 
 
 Helena M.
-- 
+- Step 2
+- Step 3
 
 Marie J.
 - Step 4
@@ -43,3 +44,4 @@ Marie J.
 Nathan Z.
 - Functions
 - Step 1
+- Step 5
