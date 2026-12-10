@@ -38,9 +38,8 @@ Helena M.
 - 
 
 Marie J.
-- Step 5
+- Step 4
 
 Nathan Z.
 - Functions
 - Step 1
-- Step 4
