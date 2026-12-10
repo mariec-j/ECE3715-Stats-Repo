@@ -1,7 +1,7 @@
 import numpy as np
 from scipy import special
 
-print(np.random.default_rng().integers(0, 2**31))
+# print(np.random.default_rng().integers(0, 2**31))
 
 def log_likelihood_ratio(x, mu0, S0, mu1, S1) -> np.ndarray: # works for S0 != S1
     return 0.5 * (np.linalg.slogdet(S0)[1] - np.linalg.slogdet(S1)[1] +
