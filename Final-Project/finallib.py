@@ -9,7 +9,21 @@ def linear_discriminant(x, mu0, mu1, S) -> np.ndarray: # the equal-covariance ca
     return (x - 0.5 * (mu1 + mu0)) @ np.linalg.solve(S, mu1 - mu0)
 
 def roc_curve_from_scores(s0, s1) -> tuple[np.ndarray, np.ndarray, float]: # (pfa, pd, auc)
-    return
+    scores = np.concatenate([s0, s1])
+    labels = np.concatenate([np.zeros(len(s0), dtype=int), np.ones(len(s1), dtype=int)])
+
+    order = np.argsort(-scores, kind="mergesort")
+    scores_sorted = scores[order]
+    labels_sorted = labels[order]
+
+    cut_idx = np.r_[np.where(np.diff(scores_sorted))[0], len(scores_sorted) - 1]
+    tp = np.cumsum(labels_sorted)[cut_idx]
+    fp = (cut_idx + 1) - tp
+
+    pd = np.r_[0.0, tp / len(s1)]
+    pfa = np.r_[0.0, fp / len(s0)]
+    auc = float(np.trapezoid(pd, pfa))
+    return pfa, pd, auc
 
 def q_function(x) -> np.ndarray: # from erfc, carried from MP2
     return 0.5 * special.erfc(x / np.sqrt(2.0))
